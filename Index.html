@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مصطفى وإيمان</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Cairo',sans-serif;background:linear-gradient(180deg,#fffaf3,#f7ead9);color:#6b4f35;text-align:center;overflow-x:hidden}
+.cover{min-height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;padding:30px;transition:1s}
+.cover.hide{opacity:0;transform:translateY(-40px);pointer-events:none;position:absolute;inset:0}
+.small{letter-spacing:3px;font-size:14px;color:#b08d5f}
+h1{font-family:'Amiri',serif;font-size:64px;line-height:1.2;margin:20px 0;color:#8a623d}
+.heart{font-size:28px;animation:beat 1.4s infinite}
+@keyframes beat{50%{transform:scale(1.25)}}
+button{background:#b08d5f;color:#fff;border:0;padding:14px 38px;border-radius:40px;font-size:18px;font-family:'Cairo';cursor:pointer;box-shadow:0 10px 25px #b08d5f55}
+main{display:none;padding:70px 24px 90px;max-width:650px;margin:auto;animation:fade 1.5s}
+@keyframes fade{from{opacity:0;transform:translateY(30px)}}
+.verse{font-family:'Amiri',serif;font-size:26px;line-height:2}
+.line{width:90px;height:1px;background:#c9a876;margin:35px auto}
+.date{font-size:42px;font-weight:600}
+.place{font-size:22px;line-height:1.9}
+.count{display:flex;gap:12px;justify-content:center;margin-top:35px}
+.box{background:#ffffffaa;border:1px solid #e5d2b5;border-radius:18px;padding:16px;width:76px}
+.box b{font-size:28px;display:block}
+.petal{position:fixed;top:-20px;color:#e8c9a8;animation:fall linear infinite;pointer-events:none}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style>
+</head>
+<body>
+
+<section class="cover" id="cover">
+  <div class="small">دعوة زفاف</div>
+  <h1>مصطفى<br><span class="heart">🤍</span><br>إيمان</h1>
+  <p style="margin-bottom:28px">يسعدنا مشاركتكم فرحتنا</p>
+  <button onclick="openInvite()">افتح الدعوة</button>
+</section>
+
+<main id="invite">
+  <p class="verse">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾</p>
+  <div class="line"></div>
+  <h1>مصطفى وإيمان</h1>
+  <p class="place">يتشرفان بدعوتكم لحضور إشهار زواجهما</p>
+  <div class="line"></div>
+  <div class="date">١ / ١ / ٢٠٢٧</div>
+  <p class="place">إشهار بمسجد حموده<br
